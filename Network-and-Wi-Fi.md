@@ -12,7 +12,7 @@ It's saved and reconnects at every boot.
 
 Terminal: `sudo netcfg wifi-scan`, then `sudo netcfg wifi "Network name" "password"`.
 
-Supported chips (x86_64): Intel 8265, 9xxx, AX200/201/210/211, BE200; Realtek
+Supported chips (x86_64): Intel 3160/3165/3168/7260/7265/8260/8265, 9xxx, AX200/201/210/211, BE200; Realtek
 rtw88/rtw89; MediaTek MT7921/7922; Qualcomm QCA9377/QCA6174; Atheros
 ath9k/ath10k. ARM also: Broadcom (Raspberry Pi).
 
