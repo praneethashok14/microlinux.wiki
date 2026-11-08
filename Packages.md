@@ -3,7 +3,7 @@
 The online repository has about 90 applications (plus the libraries they need)
 for x86_64 and ARM: Python 3, Perl, Ruby, PHP, Lua, git, gdb, valgrind, vim,
 tmux, Midnight Commander, ripgrep, nmap, tcpdump, WireGuard, OpenVPN, Tor,
-nginx, an SSH server, mpv, MuPDF, ImageMagick, Dillo, games, disk tools, …
+nginx, an SSH server, **Chromium**, mpv, MuPDF, ImageMagick, Dillo, games, disk tools, …
 It needs the internet.
 
 ## Software (graphical)
@@ -14,6 +14,15 @@ itself), or `sudo mlpkg install ml-software`. Then: menu → Software.
 Categories on the left, search at the top, **Install / Remove / Update** on
 each package, **Update all** for updates. Double-click a package for details;
 **Details** (bottom right) shows what `mlpkg` is doing.
+
+## Chromium
+
+Firefox comes with MicroLinux; **Chromium** is in the repository:
+`sudo mlpkg install chromium` (or Software → Internet & network). It's
+[ungoogled-chromium](https://github.com/ungoogled-software/ungoogled-chromium)
+(Chromium without Google services, so no Google sync), about 130–150 MB, with
+its libraries (NSS, NSPR, CUPS) installed automatically. Start it from the menu
+(All applications → Chromium) or with `chromium`.
 
 ## Terminal: mlpkg
 
