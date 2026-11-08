@@ -3,6 +3,7 @@
 | Problem | What to do |
 |---------|------------|
 | Blue **"Verification failed: (0x1A) Security Violation"** at boot | Expected the first time with Secure Boot on: [enroll the key](Secure-Boot). |
+| Dell starts **SupportAssist** ("system scan") instead of MicroLinux | The boot order doesn't include the stick: press **F12** at the logo and choose its **UEFI** entry. Optional: F2 → SupportAssist System Resolution → Auto OS Recovery Threshold → OFF. |
 | Screen stays **black** after the boot menu | Boot menu → **safe graphics**. AMD/NVIDIA graphics run on the basic firmware framebuffer. |
 | **No network / "no Wi-Fi interface found"** | Use an image from 8 Nov 2026 13:03 or later; see [Network and Wi-Fi](Network-and-Wi-Fi). |
 | **`sudo` asks for a password** | Normal on an installed system: type *your* password (`user`'s), not root's. See [Logins and sudo](Logins-and-sudo). |

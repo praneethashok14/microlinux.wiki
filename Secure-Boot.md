@@ -47,6 +47,8 @@ Secure Boot on without asking again.
 | Only "Continue boot" in the menu | Choose it, wait for the blue screen again, press a key sooner in step 2. |
 | It asks you to **type a password** | You chose **Enroll MOK**: go back (Esc) and choose **Enroll key from disk**. |
 | The `.cer` file isn't listed | Wrong drive: go back and pick another entry (the stick's EFI volume is small, a few MB). |
+| After **Reboot** the laptop starts something else (Dell: **SupportAssist** "system scan", or Windows) | The enrollment worked: the restart just used the normal boot order, without the stick. Press **F12** (Dell) at the logo and choose the stick's **UEFI** entry. Dell: to stop SupportAssist starting by itself, F2 → SupportAssist System Resolution → Auto OS Recovery Threshold → OFF. |
+| You wrote the stick again after enrolling | Nothing to do: the key is stored in the computer, not on the stick. |
 | "Verification failed" again **after** enrolling | The stick was written from an image older than 8 Nov 2026 13:29 (no Secure Boot support yet): write the current ISO. |
 
 ## Booting without enrolling (Secure Boot off)
