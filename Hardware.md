@@ -4,7 +4,7 @@
 
 | Computer | Image | Result |
 |----------|-------|--------|
-| Dell Inspiron 13 5379 (2018, Intel 8th gen, Intel Wireless-AC 3165/7265) | x86_64 | boots with **Secure Boot on** after the key enrollment; Intel graphics with power-saving firmware; Bluetooth firmware loads; Wi-Fi needs the image of 8 Nov 2026 14:54 or later (firmware `iwlwifi-7265D`) |
+| Dell Inspiron 13 5379 (2018, Intel 8th gen, Intel Wireless-AC 3165/7265) | x86_64 | boots with **Secure Boot on** after the key enrollment; Intel graphics with power-saving firmware; Bluetooth firmware loads; **Wi-Fi works** (image of 8 Nov 2026 14:54 or later: firmware `iwlwifi-7265D`); runs from a USB SSD |
 | QEMU (x86_64 q35, aarch64 virt) | both | full automated test suite passes (BIOS, UEFI, Secure Boot, USB, install, packages) |
 
 Please add your computer: open an
